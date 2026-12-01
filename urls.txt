@@ -1,0 +1,5 @@
+https://go.dev
+https://pkg.go.dev
+https://example.invalid
+https://gobyexample.com
+https://www.google.com
